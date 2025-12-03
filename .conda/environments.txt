@@ -1,0 +1,2 @@
+C:\Users\Hp\anaconda3
+C:\Users\Hp\anaconda3\envs\p-310

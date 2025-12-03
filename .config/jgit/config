@@ -1,0 +1,3 @@
+[filesystem "Oracle Corporation|22.0.2|275631504"]
+	timestampResolution = 1003 microseconds
+	minRacyThreshold = 0 nanoseconds
